@@ -17,7 +17,7 @@ const archivoBlack = Archivo_Black({
 });
 
 export const metadata: Metadata = {
-  title: 'ATELIER / Fashion Design & Styling',
+  title: 'ragecore / Fashion Design & Styling',
   description: 'Avant-garde fashion designer and stylist creating original garments, experimental wardrobe design, and complete visual concepts.',
   generator: 'v0.app',
   keywords: ['fashion design', 'styling', 'wardrobe design', 'avant-garde', 'experimental fashion'],

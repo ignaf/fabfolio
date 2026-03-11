@@ -10,7 +10,7 @@ export function Footer() {
           {/* Brand */}
           <div className="md:col-span-4">
             <Link href="/" className="font-display text-2xl tracking-wider text-foreground">
-              ATELIER
+              ragecore
             </Link>
             <p className="mt-4 text-sm text-muted-foreground leading-relaxed max-w-xs">
               Fashion design, wardrobe construction, and styling direction. 
@@ -47,11 +47,11 @@ export function Footer() {
             </p>
             <div className="flex flex-col gap-4">
               <a 
-                href="mailto:studio@atelier.com"
+                href="mailto:ragec0rerage@gmail.com"
                 className="flex items-center gap-3 text-sm text-foreground/70 hover:text-foreground transition-colors"
               >
                 <Mail className="w-4 h-4" />
-                studio@atelier.com
+                ragec0rerage@gmail.com
               </a>
               <a 
                 href="https://instagram.com"
@@ -60,7 +60,7 @@ export function Footer() {
                 className="flex items-center gap-3 text-sm text-foreground/70 hover:text-foreground transition-colors"
               >
                 <Instagram className="w-4 h-4" />
-                @atelier.studio
+                @ragecore.studio
               </a>
             </div>
           </div>
@@ -71,7 +71,7 @@ export function Footer() {
       <div className="border-t border-border px-6 md:px-12 lg:px-16 py-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground">
-            {new Date().getFullYear()} ATELIER. All rights reserved.
+            {new Date().getFullYear()} ragecore. All rights reserved.
           </p>
           <a 
             href="#top"

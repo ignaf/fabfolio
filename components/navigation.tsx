@@ -22,7 +22,7 @@ export function Navigation() {
           href="/" 
           className="font-display text-xl md:text-2xl tracking-wider text-white hover:opacity-70 transition-opacity"
         >
-          ATELIER
+          ragecore
         </Link>
 
         {/* Desktop Navigation */}

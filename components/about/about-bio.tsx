@@ -36,7 +36,7 @@ export function AboutBio() {
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-8 mt-16 pt-16 border-t border-border">
+            {/* <div className="grid grid-cols-3 gap-8 mt-16 pt-16 border-t border-border">
               <div>
                 <p className="font-display text-3xl md:text-4xl text-foreground mb-2">
                   50+
@@ -61,7 +61,7 @@ export function AboutBio() {
                   COUNTRIES
                 </p>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

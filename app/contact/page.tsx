@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/contact/contact-form"
 import { ContactInfo } from "@/components/contact/contact-info"
 
 export const metadata = {
-  title: "Contact / ATELIER",
+  title: "Contact / ragecore",
   description: "Get in touch for styling projects, commissioned pieces, or collaboration inquiries.",
 }
 

@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: ProjectPageProps) {
   }
 
   return {
-    title: `${project.title} / ATELIER`,
+    title: `${project.title} / ragecore`,
     description: project.description,
   }
 }

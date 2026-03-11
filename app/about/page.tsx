@@ -6,7 +6,7 @@ import { AboutPhilosophy } from "@/components/about/about-philosophy"
 import { AboutExperience } from "@/components/about/about-experience"
 
 export const metadata = {
-  title: "About / ATELIER",
+  title: "About / ragecore",
   description: "Fashion designer and stylist specializing in original garment creation, experimental wardrobe design, and complete visual concept development.",
 }
 
@@ -16,8 +16,8 @@ export default function AboutPage() {
       <Navigation />
       <AboutHero />
       <AboutBio />
-      <AboutPhilosophy />
-      <AboutExperience />
+      {/* <AboutPhilosophy /> */}
+      {/* <AboutExperience /> */}
       <Footer />
     </main>
   )

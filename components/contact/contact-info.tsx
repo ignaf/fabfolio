@@ -11,13 +11,13 @@ export function ContactInfo() {
         {/* Email */}
         <div className="mb-12">
           <a 
-            href="mailto:studio@atelier.com"
+            href="mailto:ragec0rerage@gmail.com"
             className="group flex items-start gap-4"
           >
             <Mail className="w-5 h-5 text-primary mt-0.5" />
             <div>
               <p className="text-foreground group-hover:text-primary transition-colors">
-                studio@atelier.com
+                ragec0rerage@gmail.com
               </p>
               <p className="text-xs text-muted-foreground mt-1">
                 For inquiries and collaborations
@@ -32,7 +32,7 @@ export function ContactInfo() {
             <MapPin className="w-5 h-5 text-primary mt-0.5" />
             <div>
               <p className="text-foreground">
-                Based in New York
+                Based in Buenos Aires
               </p>
               <p className="text-xs text-muted-foreground mt-1">
                 Available for projects worldwide
@@ -48,14 +48,14 @@ export function ContactInfo() {
           </p>
           <div className="flex flex-col gap-4">
             <a 
-              href="https://instagram.com"
+              href="https://www.instagram.com/rage.c0re/"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center gap-3"
             >
               <Instagram className="w-5 h-5 text-muted-foreground group-hover:text-foreground transition-colors" />
               <span className="text-sm text-muted-foreground group-hover:text-foreground transition-colors">
-                @atelier.studio
+                @rage.c0re
               </span>
               <ArrowUpRight className="w-3 h-3 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity" />
             </a>
