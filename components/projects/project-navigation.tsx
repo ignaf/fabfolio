@@ -1,0 +1,69 @@
+import Link from "next/link"
+import { ArrowLeft, ArrowRight } from "lucide-react"
+import type { Project } from "@/lib/projects"
+
+interface ProjectNavigationProps {
+  prev: Project | null
+  next: Project | null
+}
+
+export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
+  return (
+    <section className="border-t border-border">
+      <div className="grid md:grid-cols-2">
+        {/* Previous project */}
+        {prev ? (
+          <Link
+            href={`/projects/${prev.id}`}
+            className="group flex items-center gap-6 px-6 md:px-12 lg:px-16 py-12 md:py-16 border-b md:border-b-0 md:border-r border-border hover:bg-card transition-colors"
+          >
+            <ArrowLeft className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:-translate-x-2 transition-all" />
+            <div>
+              <p className="text-[10px] tracking-[0.3em] text-muted-foreground mb-2">
+                PREVIOUS
+              </p>
+              <p className="font-display text-xl md:text-2xl text-foreground">
+                {prev.title}
+              </p>
+            </div>
+          </Link>
+        ) : (
+          <div className="hidden md:block px-6 md:px-12 lg:px-16 py-12 md:py-16 border-r border-border" />
+        )}
+
+        {/* Next project */}
+        {next ? (
+          <Link
+            href={`/projects/${next.id}`}
+            className="group flex items-center justify-end gap-6 px-6 md:px-12 lg:px-16 py-12 md:py-16 hover:bg-card transition-colors"
+          >
+            <div className="text-right">
+              <p className="text-[10px] tracking-[0.3em] text-muted-foreground mb-2">
+                NEXT
+              </p>
+              <p className="font-display text-xl md:text-2xl text-foreground">
+                {next.title}
+              </p>
+            </div>
+            <ArrowRight className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:translate-x-2 transition-all" />
+          </Link>
+        ) : (
+          <Link
+            href="/projects"
+            className="group flex items-center justify-end gap-6 px-6 md:px-12 lg:px-16 py-12 md:py-16 hover:bg-card transition-colors"
+          >
+            <div className="text-right">
+              <p className="text-[10px] tracking-[0.3em] text-muted-foreground mb-2">
+                BACK TO
+              </p>
+              <p className="font-display text-xl md:text-2xl text-foreground">
+                ALL PROJECTS
+              </p>
+            </div>
+            <ArrowRight className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:translate-x-2 transition-all" />
+          </Link>
+        )}
+      </div>
+    </section>
+  )
+}
