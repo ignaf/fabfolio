@@ -1,8 +1,10 @@
 "use client"
 
 import { useState } from "react"
+import { useTranslations } from "@/components/language-context"
 
 export function ContactForm() {
+  const t = useTranslations()
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -36,11 +38,10 @@ export function ContactForm() {
         <div className="max-w-md">
           <div className="w-12 h-px bg-primary mb-8" />
           <h2 className="font-display text-2xl text-foreground mb-4">
-            MESSAGE SENT
+            {t.contact?.form?.successTitle}
           </h2>
           <p className="text-muted-foreground leading-relaxed">
-            Thank you for reaching out. I{"'"}ll review your inquiry and 
-            respond within 2-3 business days.
+            {t.contact?.form?.successMessage}
           </p>
         </div>
       </div>
@@ -56,7 +57,7 @@ export function ContactForm() {
             htmlFor="name"
             className="block text-[10px] tracking-[0.3em] text-muted-foreground mb-3"
           >
-            NAME
+            {t.contact?.form?.labels?.name}
           </label>
           <input
             type="text"
@@ -66,7 +67,7 @@ export function ContactForm() {
             value={formData.name}
             onChange={handleChange}
             className="w-full bg-transparent border-b border-border pb-3 text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none transition-colors"
-            placeholder="Your name"
+            placeholder={t.contact?.form?.placeholders?.name}
           />
         </div>
 
@@ -76,7 +77,7 @@ export function ContactForm() {
             htmlFor="email"
             className="block text-[10px] tracking-[0.3em] text-muted-foreground mb-3"
           >
-            EMAIL
+            {t.contact?.form?.labels?.email}
           </label>
           <input
             type="email"
@@ -86,7 +87,7 @@ export function ContactForm() {
             value={formData.email}
             onChange={handleChange}
             className="w-full bg-transparent border-b border-border pb-3 text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none transition-colors"
-            placeholder="your@email.com"
+            placeholder={t.contact?.form?.placeholders?.email}
           />
         </div>
 
@@ -96,7 +97,7 @@ export function ContactForm() {
             htmlFor="projectType"
             className="block text-[10px] tracking-[0.3em] text-muted-foreground mb-3"
           >
-            PROJECT TYPE
+            {t.contact?.form?.labels?.projectType}
           </label>
           <select
             id="projectType"
@@ -105,13 +106,12 @@ export function ContactForm() {
             onChange={handleChange}
             className="w-full bg-transparent border-b border-border pb-3 text-foreground focus:border-primary focus:outline-none transition-colors appearance-none cursor-pointer"
           >
-            <option value="" className="bg-background">Select project type</option>
-            <option value="editorial" className="bg-background">Editorial / Photoshoot</option>
-            <option value="collection" className="bg-background">Collection Design</option>
-            <option value="commissioned" className="bg-background">Commissioned Piece</option>
-            <option value="costume" className="bg-background">Costume Design</option>
-            <option value="collaboration" className="bg-background">Collaboration</option>
-            <option value="other" className="bg-background">Other</option>
+            <option value="" className="bg-background">{t.contact?.form?.placeholders?.projectType}</option>
+            {t.contact?.form?.projectTypeOptions?.map((option: any) => (
+              <option key={option.value} value={option.value} className="bg-background">
+                {option.label}
+              </option>
+            ))}
           </select>
         </div>
 
@@ -121,7 +121,7 @@ export function ContactForm() {
             htmlFor="message"
             className="block text-[10px] tracking-[0.3em] text-muted-foreground mb-3"
           >
-            MESSAGE
+            {t.contact?.form?.labels?.message}
           </label>
           <textarea
             id="message"
@@ -131,7 +131,7 @@ export function ContactForm() {
             value={formData.message}
             onChange={handleChange}
             className="w-full bg-transparent border-b border-border pb-3 text-foreground placeholder:text-muted-foreground/50 focus:border-primary focus:outline-none transition-colors resize-none"
-            placeholder="Tell me about your project..."
+            placeholder={t.contact?.form?.placeholders?.message}
           />
         </div>
 
@@ -142,7 +142,7 @@ export function ContactForm() {
           className="group flex items-center gap-4 text-xs tracking-[0.2em] text-foreground hover:text-primary transition-colors disabled:opacity-50"
         >
           <span className="w-12 h-px bg-current group-hover:w-20 transition-all duration-300" />
-          {isSubmitting ? "SENDING..." : "SEND MESSAGE"}
+          {isSubmitting ? t.contact?.form?.sendingButton : t.contact?.form?.submitButton}
         </button>
       </form>
     </div>

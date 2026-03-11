@@ -1,0 +1,229 @@
+{
+  "site": {
+    "title": "ragecore / Diseño de Moda y Estilismo",
+    "description": "Diseñadora de moda de vanguardia y estilista creando prendas originales, diseño experimental de guardarropa y conceptos visuales completos."
+  },
+  "navigation": {
+    "logo": "ragecore",
+    "projects": "PROYECTOS",
+    "about": "ACERCA DE",
+    "contact": "CONTACTO",
+    "toggleMenu": "Alternar menú",
+    "language": {
+      "es": "ES",
+      "en": "EN",
+      "esLabel": "Español",
+      "enLabel": "English"
+    }
+  },
+  "home": {
+    "pageTitle": "ragecore / Diseño de Moda y Estilismo",
+    "pageDescription": "Diseñadora de moda de vanguardia y estilista creando prendas originales, diseño experimental de guardarropa y conceptos visuales completos.",
+    "hero": {
+      "archiveLabel": "ARCHIVO",
+      "projectsCountLabel": "PROYECTOS",
+      "mainTitle": "PROYECTOS",
+      "description": "Colecciones, trabajo editorial y piezas experimentales. Cada proyecto representa una visión creativa completa — desde el concepto inicial hasta la construcción de la prenda y el estilismo final."
+    }
+  },
+  "about": {
+    "pageTitle": "Acerca de / ragecore",
+    "pageDescription": "Diseñadora de moda y estilista especializada en la creación de prendas originales, diseño experimental de guardarropa y desarrollo de conceptos visuales completos.",
+    "hero": {
+      "label": "ACERCA DE",
+      "titleLine1": "LA",
+      "titleLine2": "DISEÑADORA",
+      "subtitle": "Diseñadora de moda y estilista trabajando en la intersección entre construcción de prendas, diseño conceptual y narrativa visual.",
+      "established": "EST. 2018",
+      "portraitAlt": "Retrato de la diseñadora"
+    },
+    "biography": {
+      "label": "BIOGRAFÍA",
+      "paragraphs": [
+        "Con una trayectoria que abarca bellas artes, diseño textil y construcción de prendas, considero la moda como una forma de escultura tridimensional que vive en el cuerpo humano. Mi trabajo existe en la intersección entre diseño, oficio y arte conceptual.",
+        "A diferencia de los estilistas tradicionales que seleccionan de colecciones existentes, yo diseño, patrono y construyo prendas originales como parte de cada proyecto. Esto permite control creativo completo — cada costura, cada textura, cada silueta es intencional y sirve la narrativa visual más amplia.",
+        "Mi estética se inspira en la decadencia industrial, la arquitectura brutalista y la belleza cruda de los materiales sin terminar. Me atrae la tensión entre la fragilidad y la resistencia, entre lo artesanal y lo mecánico."
+      ]
+    },
+    "philosophy": {
+      "label": "FILOSOFÍA DE DISEÑO",
+      "items": [
+        {
+          "number": "01",
+          "title": "CREACIÓN ORIGINAL",
+          "text": "Cada prenda es diseñada y construida desde cero. Sin piezas de serie, sin modificaciones de diseños existentes. Autoría completa desde el concepto hasta la finalización."
+        },
+        {
+          "number": "02",
+          "title": "VERDAD DE MATERIALES",
+          "text": "Los materiales se eligen y se manipulan para expresar su carácter esencial. El cuero se permite agrietar, el metal oxidarse, la tela deshilacharse. La belleza está en la expresión honesta de la sustancia."
+        },
+        {
+          "number": "03",
+          "title": "PROFUNDIDAD CONCEPTUAL",
+          "text": "La moda es comunicación. Cada proyecto comienza con un concepto — una pregunta, un tema, un problema visual — que guía todas las decisiones de diseño y da significado al trabajo más allá de la estética."
+        },
+        {
+          "number": "04",
+          "title": "EL OFICIO COMO ARTE",
+          "text": "El proceso es tan importante como el resultado. La construcción manual, la imperfección deliberada y las marcas visibles del proceso honran el trabajo de creación y dan a cada pieza su alma."
+        }
+      ]
+    },
+    "experience": {
+      "label": "EXPERIENCIA",
+      "items": [
+        {
+          "period": "2022 — PRESENTE",
+          "title": "Diseñadora Independiente y Estilista",
+          "description": "Dirección creativa completa para sesiones editoriales, colecciones y piezas encargadas."
+        },
+        {
+          "period": "2020 — 2022",
+          "title": "Diseñadora de Vestuario",
+          "description": "Diseño y construcción de vestuarios para producciones de cine y teatro independientes."
+        },
+        {
+          "period": "2018 — 2020",
+          "title": "Asistente de Diseño",
+          "description": "Asistente de diseñadores senior en una casa de moda de vanguardia, enfocándose en técnicas de construcción."
+        },
+        {
+          "period": "2016 — 2018",
+          "title": "Estudios de Textil",
+          "description": "Educación formal en diseño textil, creación de patrones y construcción de prendas."
+        }
+      ],
+      "capabilitiesLabel": "HABILIDADES",
+      "skills": [
+        "Diseño de Prendas",
+        "Creación de Patrones",
+        "Construcción",
+        "Tratamiento Textil",
+        "Dirección de Estilismo",
+        "Dirección de Arte",
+        "Desarrollo de Conceptos",
+        "Selección de Materiales"
+      ],
+      "recognitionLabel": "RECONOCIMIENTO",
+      "awards": [
+        "Premio a Diseñadora Emergente, 2023",
+        "Exhibición en Semana de Moda, 2022",
+        "Beca de Innovación Textil, 2021"
+      ]
+    }
+  },
+  "contact": {
+    "pageTitle": "Contacto / ragecore",
+    "pageDescription": "Ponte en contacto para proyectos de estilismo, piezas encargadas o consultas de colaboración.",
+    "hero": {
+      "label": "DÉJAME UN MENSAJE",
+      "title": "CONTACTO",
+      "description": "Disponible para proyectos de estilismo, piezas encargadas, trabajo editorial y colaboraciones creativas. Hablemos sobre tu visión."
+    },
+    "form": {
+      "labels": {
+        "name": "NOMBRE",
+        "email": "EMAIL",
+        "projectType": "TIPO DE PROYECTO",
+        "message": "MENSAJE"
+      },
+      "placeholders": {
+        "name": "Tu nombre",
+        "email": "tu@email.com",
+        "projectType": "Selecciona tipo de proyecto",
+        "message": "Cuéntame sobre tu proyecto..."
+      },
+      "projectTypeOptions": [
+        { "value": "editorial", "label": "Editorial / Sesión Fotográfica" },
+        { "value": "collection", "label": "Diseño de Colección" },
+        { "value": "commissioned", "label": "Pieza Encargada" },
+        { "value": "costume", "label": "Diseño de Vestuario" },
+        { "value": "collaboration", "label": "Colaboración" },
+        { "value": "other", "label": "Otro" }
+      ],
+      "submitButton": "ENVIAR MENSAJE",
+      "sendingButton": "ENVIANDO...",
+      "successTitle": "MENSAJE ENVIADO",
+      "successMessage": "Gracias por comunicarte. Revisaré tu consulta y responderé en 2-3 días hábiles."
+    },
+    "contactInfo": {
+      "directContactLabel": "CONTACTO DIRECTO",
+      "email": {
+        "address": "ragec0rerage@gmail.com",
+        "href": "mailto:ragec0rerage@gmail.com",
+        "description": "Para consultas y colaboraciones"
+      },
+      "location": {
+        "city": "Basada en Buenos Aires",
+        "availability": "Disponible para proyectos en todo el mundo"
+      },
+      "followLabel": "SÍGUEME",
+      "social": {
+        "instagram": {
+          "handle": "@rage.c0re",
+          "url": "https://www.instagram.com/rage.c0re/"
+        }
+      },
+      "ctaSection": {
+        "title": "CREEMOS JUNTOS",
+        "description": "Estoy particularmente interesada en proyectos que empujen límites creativos — editoriales experimentales, colecciones conceptuales y colaboraciones con artistas, fotógrafos y marcas que valoren la creación original."
+      },
+      "responseTime": "Tiempo de respuesta típico: 2-3 días hábiles"
+    }
+  },
+  "projects": {
+    "archiveLabel": "ARCHIVO",
+    "projectsLabel": "PROYECTOS",
+    "gallery": {
+      "final": "LOOK FINAL",
+      "process": "PROCESO",
+      "sketch": "BOCETO",
+      "material": "MATERIAL",
+      "scrollToExplore": "DESPLÁZATE PARA EXPLORAR",
+      "lightboxClose": "Cerrar galería",
+      "lightboxPrev": "Imagen anterior",
+      "lightboxNext": "Siguiente imagen"
+    },
+    "navigation": {
+      "previous": "ANTERIOR",
+      "next": "SIGUIENTE",
+      "backTo": "VOLVER A",
+      "allProjects": "TODOS LOS PROYECTOS"
+    },
+    "details": {
+      "conceptLabel": "CONCEPTO",
+      "roleLabel": "ROL",
+      "materialsLabel": "MATERIALES",
+      "yearLabel": "AÑO",
+      "processLabel": "PROCESO"
+    }
+  },
+  "footer": {
+    "brandName": "ragecore",
+    "brandDescription": "Diseño de moda, construcción de guardarropa y dirección de estilismo. Creando conceptos visuales completos desde el concepto hasta la composición final.",
+    "navigation": {
+      "label": "NAVEGACIÓN",
+      "links": [
+        { "href": "/", "label": "Proyectos" },
+        { "href": "/about", "label": "Acerca de" },
+        { "href": "/contact", "label": "Contacto" }
+      ]
+    },
+    "connect": {
+      "label": "CONECTA",
+      "email": {
+        "address": "ragec0rerage@gmail.com",
+        "href": "mailto:ragec0rerage@gmail.com"
+      },
+      "instagram": {
+        "handle": "@ragecore.studio",
+        "url": "https://instagram.com"
+      }
+    },
+    "bottomBar": {
+      "copyright": "{year} ragecore. Todos los derechos reservados.",
+      "backToTop": "VOLVER ARRIBA"
+    }
+  }
+}

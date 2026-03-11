@@ -1,0 +1,229 @@
+{
+  "site": {
+    "title": "ragecore / Fashion Design & Styling",
+    "description": "Avant-garde fashion designer and stylist creating original garments, experimental wardrobe design, and complete visual concepts."
+  },
+  "navigation": {
+    "logo": "ragecore",
+    "projects": "PROJECTS",
+    "about": "ABOUT",
+    "contact": "CONTACT",
+    "toggleMenu": "Toggle menu",
+    "language": {
+      "es": "ES",
+      "en": "EN",
+      "esLabel": "Español",
+      "enLabel": "English"
+    }
+  },
+  "home": {
+    "pageTitle": "ragecore / Fashion Design & Styling",
+    "pageDescription": "Avant-garde fashion designer and stylist creating original garments, experimental wardrobe design, and complete visual concepts.",
+    "hero": {
+      "archiveLabel": "ARCHIVE",
+      "projectsCountLabel": "PROJECTS",
+      "mainTitle": "PROJECTS",
+      "description": "Collections, editorial work, and experimental pieces. Each project represents a complete creative vision — from initial concept through garment construction to final styling."
+    }
+  },
+  "about": {
+    "pageTitle": "About / ragecore",
+    "pageDescription": "Fashion designer and stylist specializing in original garment creation, experimental wardrobe design, and complete visual concept development.",
+    "hero": {
+      "label": "ABOUT",
+      "titleLine1": "THE",
+      "titleLine2": "DESIGNER",
+      "subtitle": "Fashion designer and stylist working at the intersection of garment construction, conceptual design, and visual storytelling.",
+      "established": "EST. 2018",
+      "portraitAlt": "Designer portrait"
+    },
+    "biography": {
+      "label": "BIOGRAPHY",
+      "paragraphs": [
+        "With a background spanning fine art, textile design, and garment construction, I approach fashion as a form of three-dimensional sculpture that lives on the human body. My work exists at the intersection of design, craft, and conceptual art.",
+        "Unlike traditional stylists who select from existing collections, I design, pattern, and construct original garments as part of each project. This allows for complete creative control — every seam, every texture, every silhouette is intentional and serves the larger visual narrative.",
+        "My aesthetic draws from industrial decay, brutalist architecture, and the raw beauty of unfinished materials. I'm drawn to the tension between fragility and strength, between the handmade and the mechanical."
+      ]
+    },
+    "philosophy": {
+      "label": "DESIGN PHILOSOPHY",
+      "items": [
+        {
+          "number": "01",
+          "title": "ORIGINAL CREATION",
+          "text": "Every garment is designed and constructed from the ground up. No off-the-rack pieces, no modifications of existing designs. Complete authorship from concept to completion."
+        },
+        {
+          "number": "02",
+          "title": "MATERIAL TRUTH",
+          "text": "Materials are chosen and manipulated to express their essential character. Leather is allowed to crack, metal to oxidize, fabric to fray. The beauty is in the honest expression of substance."
+        },
+        {
+          "number": "03",
+          "title": "CONCEPTUAL DEPTH",
+          "text": "Fashion is communication. Every project begins with a concept — a question, a theme, a visual problem — that guides all design decisions and gives the work meaning beyond aesthetics."
+        },
+        {
+          "number": "04",
+          "title": "CRAFT AS ART",
+          "text": "The making is as important as the made. Hand construction, deliberate imperfection, and visible process marks honor the labor of creation and give each piece its soul."
+        }
+      ]
+    },
+    "experience": {
+      "label": "EXPERIENCE",
+      "items": [
+        {
+          "period": "2022 — PRESENT",
+          "title": "Independent Designer & Stylist",
+          "description": "Full creative direction for editorial shoots, collections, and commissioned pieces."
+        },
+        {
+          "period": "2020 — 2022",
+          "title": "Costume Designer",
+          "description": "Designed and constructed costumes for independent film and theater productions."
+        },
+        {
+          "period": "2018 — 2020",
+          "title": "Design Assistant",
+          "description": "Assisted senior designers at an avant-garde fashion house, focusing on construction techniques."
+        },
+        {
+          "period": "2016 — 2018",
+          "title": "Textile Studies",
+          "description": "Formal education in textile design, pattern making, and garment construction."
+        }
+      ],
+      "capabilitiesLabel": "CAPABILITIES",
+      "skills": [
+        "Garment Design",
+        "Pattern Making",
+        "Construction",
+        "Textile Treatment",
+        "Styling Direction",
+        "Art Direction",
+        "Concept Development",
+        "Material Sourcing"
+      ],
+      "recognitionLabel": "RECOGNITION",
+      "awards": [
+        "Emerging Designer Award, 2023",
+        "Fashion Week Showcase, 2022",
+        "Textile Innovation Grant, 2021"
+      ]
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact / ragecore",
+    "pageDescription": "Get in touch for styling projects, commissioned pieces, or collaboration inquiries.",
+    "hero": {
+      "label": "GET IN TOUCH",
+      "title": "CONTACT",
+      "description": "Available for styling projects, commissioned pieces, editorial work, and creative collaborations. Let's discuss your vision."
+    },
+    "form": {
+      "labels": {
+        "name": "NAME",
+        "email": "EMAIL",
+        "projectType": "PROJECT TYPE",
+        "message": "MESSAGE"
+      },
+      "placeholders": {
+        "name": "Your name",
+        "email": "your@email.com",
+        "projectType": "Select project type",
+        "message": "Tell me about your project..."
+      },
+      "projectTypeOptions": [
+        { "value": "editorial", "label": "Editorial / Photoshoot" },
+        { "value": "collection", "label": "Collection Design" },
+        { "value": "commissioned", "label": "Commissioned Piece" },
+        { "value": "costume", "label": "Costume Design" },
+        { "value": "collaboration", "label": "Collaboration" },
+        { "value": "other", "label": "Other" }
+      ],
+      "submitButton": "SEND MESSAGE",
+      "sendingButton": "SENDING...",
+      "successTitle": "MESSAGE SENT",
+      "successMessage": "Thank you for reaching out. I'll review your inquiry and respond within 2-3 business days."
+    },
+    "contactInfo": {
+      "directContactLabel": "DIRECT CONTACT",
+      "email": {
+        "address": "ragec0rerage@gmail.com",
+        "href": "mailto:ragec0rerage@gmail.com",
+        "description": "For inquiries and collaborations"
+      },
+      "location": {
+        "city": "Based in Buenos Aires",
+        "availability": "Available for projects worldwide"
+      },
+      "followLabel": "FOLLOW",
+      "social": {
+        "instagram": {
+          "handle": "@rage.c0re",
+          "url": "https://www.instagram.com/rage.c0re/"
+        }
+      },
+      "ctaSection": {
+        "title": "LET'S CREATE TOGETHER",
+        "description": "I'm particularly interested in projects that push creative boundaries — experimental editorials, conceptual collections, and collaborations with artists, photographers, and brands who value original creation."
+      },
+      "responseTime": "Typical response time: 2-3 business days"
+    }
+  },
+  "projects": {
+    "archiveLabel": "ARCHIVE",
+    "projectsLabel": "PROJECTS",
+    "gallery": {
+      "final": "FINAL LOOK",
+      "process": "PROCESS",
+      "sketch": "SKETCH",
+      "material": "MATERIAL",
+      "scrollToExplore": "SCROLL TO EXPLORE",
+      "lightboxClose": "Close lightbox",
+      "lightboxPrev": "Previous image",
+      "lightboxNext": "Next image"
+    },
+    "navigation": {
+      "previous": "PREVIOUS",
+      "next": "NEXT",
+      "backTo": "BACK TO",
+      "allProjects": "ALL PROJECTS"
+    },
+    "details": {
+      "conceptLabel": "CONCEPT",
+      "roleLabel": "ROLE",
+      "materialsLabel": "MATERIALS",
+      "yearLabel": "YEAR",
+      "processLabel": "PROCESS"
+    }
+  },
+  "footer": {
+    "brandName": "ragecore",
+    "brandDescription": "Fashion design, wardrobe construction, and styling direction. Creating complete visual concepts from concept to final composition.",
+    "navigation": {
+      "label": "NAVIGATION",
+      "links": [
+        { "href": "/", "label": "Projects" },
+        { "href": "/about", "label": "About" },
+        { "href": "/contact", "label": "Contact" }
+      ]
+    },
+    "connect": {
+      "label": "CONNECT",
+      "email": {
+        "address": "ragec0rerage@gmail.com",
+        "href": "mailto:ragec0rerage@gmail.com"
+      },
+      "instagram": {
+        "handle": "@ragecore.studio",
+        "url": "https://instagram.com"
+      }
+    },
+    "bottomBar": {
+      "copyright": "{year} ragecore. All rights reserved.",
+      "backToTop": "BACK TO TOP"
+    }
+  }
+}

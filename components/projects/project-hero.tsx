@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import { useEffect, useState } from "react"
+import { useTranslations } from "@/components/language-context"
 import type { Project } from "@/lib/projects"
 
 interface ProjectHeroProps {
@@ -9,6 +10,7 @@ interface ProjectHeroProps {
 }
 
 export function ProjectHero({ project }: ProjectHeroProps) {
+  const t = useTranslations()
   const [scrollY, setScrollY] = useState(0)
 
   useEffect(() => {
@@ -67,7 +69,7 @@ export function ProjectHero({ project }: ProjectHeroProps) {
       {/* Side info */}
       <div className="hidden lg:block absolute right-8 bottom-24">
         <div className="flex flex-col items-end gap-4">
-          <p className="text-[10px] tracking-[0.3em] text-muted-foreground">SCROLL TO EXPLORE</p>
+          <p className="text-[10px] tracking-[0.3em] text-muted-foreground">{t.projects?.gallery?.scrollToExplore}</p>
           <div className="w-px h-16 bg-gradient-to-b from-muted-foreground to-transparent" />
         </div>
       </div>

@@ -1,6 +1,11 @@
+"use client"
+
 import Image from "next/image"
+import { useTranslations } from "@/components/language-context"
 
 export function AboutHero() {
+  const t = useTranslations()
+
   return (
     <section className="pt-32 md:pt-40 pb-16 md:pb-24 px-6 md:px-12 lg:px-16">
       <div className="max-w-7xl mx-auto">
@@ -8,20 +13,19 @@ export function AboutHero() {
           {/* Text content */}
           <div className="md:col-span-5 md:col-start-1">
             <p className="text-[10px] tracking-[0.4em] text-muted-foreground mb-6">
-              ABOUT
+              {t.about?.hero?.label}
             </p>
             <h1 className="font-display text-5xl md:text-6xl lg:text-7xl text-foreground mb-8">
-              THE
+              {t.about?.hero?.titleLine1}
               <br />
-              DESIGNER
+              {t.about?.hero?.titleLine2}
             </h1>
             <p className="text-lg text-foreground/80 leading-relaxed mb-8">
-              Fashion designer and stylist working at the intersection of 
-              garment construction, conceptual design, and visual storytelling.
+              {t.about?.hero?.subtitle}
             </p>
             <div className="flex items-center gap-6">
               <div className="w-16 h-px bg-primary" />
-              <span className="text-[10px] tracking-[0.3em] text-muted-foreground">EST. 2018</span>
+              <span className="text-[10px] tracking-[0.3em] text-muted-foreground">{t.about?.hero?.established}</span>
             </div>
           </div>
 
@@ -30,7 +34,7 @@ export function AboutHero() {
             <div className="relative aspect-[3/4] bg-card overflow-hidden">
               <Image
                 src="/images/about/portrait.jpg"
-                alt="Designer portrait"
+                alt={t.about?.hero?.portraitAlt}
                 fill
                 className="object-cover"
               />

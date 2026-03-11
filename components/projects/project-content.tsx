@@ -1,3 +1,4 @@
+import { useTranslations } from "@/components/language-context"
 import type { Project } from "@/lib/projects"
 
 interface ProjectContentProps {
@@ -5,6 +6,8 @@ interface ProjectContentProps {
 }
 
 export function ProjectContent({ project }: ProjectContentProps) {
+  const t = useTranslations()
+
   return (
     <section className="py-24 md:py-32 px-6 md:px-12 lg:px-16">
       <div className="max-w-6xl mx-auto">
@@ -12,7 +15,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
           {/* Main description */}
           <div className="md:col-span-7">
             <p className="text-[10px] tracking-[0.4em] text-muted-foreground mb-6">
-              CONCEPT
+              {t.projects?.details?.conceptLabel}
             </p>
             <div className="prose prose-invert prose-lg max-w-none">
               <p className="text-foreground/90 leading-relaxed text-lg">
@@ -26,7 +29,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
             {/* Roles */}
             <div className="mb-10">
               <p className="text-[10px] tracking-[0.4em] text-muted-foreground mb-4">
-                ROLE
+                {t.projects?.details?.roleLabel}
               </p>
               <ul className="space-y-2">
                 {project.roles.map((role) => (
@@ -40,7 +43,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
             {/* Materials */}
             <div className="mb-10">
               <p className="text-[10px] tracking-[0.4em] text-muted-foreground mb-4">
-                MATERIALS
+                {t.projects?.details?.materialsLabel}
               </p>
               <ul className="space-y-2">
                 {project.materials.map((material) => (
@@ -54,7 +57,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
             {/* Year */}
             <div>
               <p className="text-[10px] tracking-[0.4em] text-muted-foreground mb-4">
-                YEAR
+                {t.projects?.details?.yearLabel}
               </p>
               <p className="text-sm text-foreground/80">{project.year}</p>
             </div>
@@ -64,7 +67,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
         {/* Decorative line */}
         <div className="mt-24 flex items-center gap-8">
           <div className="flex-1 h-px bg-border" />
-          <span className="text-[10px] tracking-[0.4em] text-muted-foreground">PROCESS</span>
+          <span className="text-[10px] tracking-[0.4em] text-muted-foreground">{t.projects?.details?.processLabel}</span>
           <div className="flex-1 h-px bg-border" />
         </div>
       </div>

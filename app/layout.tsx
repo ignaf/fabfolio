@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next'
 import { Space_Grotesk, Archivo_Black } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { LanguageProvider } from '@/components/language-context'
+import { HtmlLangUpdater } from '@/components/html-lang-updater'
 import './globals.css'
 
 const spaceGrotesk = Space_Grotesk({ 
@@ -52,7 +54,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body className={`${spaceGrotesk.variable} ${archivoBlack.variable} font-sans antialiased bg-background text-foreground`}>
-        {children}
+        <LanguageProvider>
+          <HtmlLangUpdater />
+          {children}
+        </LanguageProvider>
         <Analytics />
       </body>
     </html>

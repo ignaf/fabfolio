@@ -1,4 +1,7 @@
+"use client"
+
 import { notFound } from "next/navigation"
+import { useParams } from "next/navigation"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { ProjectHero } from "@/components/projects/project-hero"
@@ -7,32 +10,9 @@ import { ProjectGallery } from "@/components/projects/project-gallery"
 import { ProjectNavigation } from "@/components/projects/project-navigation"
 import { projects, getProjectById } from "@/lib/projects"
 
-interface ProjectPageProps {
-  params: Promise<{ id: string }>
-}
-
-export async function generateStaticParams() {
-  return projects.map((project) => ({
-    id: project.id,
-  }))
-}
-
-export async function generateMetadata({ params }: ProjectPageProps) {
-  const { id } = await params
-  const project = getProjectById(id)
-  
-  if (!project) {
-    return { title: "Project Not Found" }
-  }
-
-  return {
-    title: `${project.title} / ragecore`,
-    description: project.description,
-  }
-}
-
-export default async function ProjectPage({ params }: ProjectPageProps) {
-  const { id } = await params
+export default function ProjectPage() {
+  const params = useParams()
+  const id = params.id as string
   const project = getProjectById(id)
 
   if (!project) {

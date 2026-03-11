@@ -3,21 +3,23 @@
 import Image from "next/image"
 import { useState } from "react"
 import { X, ChevronLeft, ChevronRight } from "lucide-react"
+import { useTranslations } from "@/components/language-context"
 import type { Project } from "@/lib/projects"
 
 interface ProjectGalleryProps {
   project: Project
 }
 
-const typeLabels = {
-  final: "FINAL LOOK",
-  process: "PROCESS",
-  sketch: "SKETCH",
-  material: "MATERIAL",
-}
-
 export function ProjectGallery({ project }: ProjectGalleryProps) {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
+  const t = useTranslations()
+
+  const typeLabels = {
+    final: t.projects?.gallery?.finalLook || "FINAL LOOK",
+    process: t.projects?.gallery?.process || "PROCESS",
+    sketch: t.projects?.gallery?.sketch || "SKETCH",
+    material: t.projects?.gallery?.material || "MATERIAL",
+  }
 
   const openLightbox = (index: number) => setLightboxIndex(index)
   const closeLightbox = () => setLightboxIndex(null)

@@ -1,5 +1,8 @@
+"use client"
+
 import Link from "next/link"
 import { ArrowLeft, ArrowRight } from "lucide-react"
+import { useTranslations } from "@/components/language-context"
 import type { Project } from "@/lib/projects"
 
 interface ProjectNavigationProps {
@@ -8,6 +11,7 @@ interface ProjectNavigationProps {
 }
 
 export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
+  const t = useTranslations()
   return (
     <section className="border-t border-border">
       <div className="grid md:grid-cols-2">
@@ -20,7 +24,7 @@ export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
             <ArrowLeft className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:-translate-x-2 transition-all" />
             <div>
               <p className="text-[10px] tracking-[0.3em] text-muted-foreground mb-2">
-                PREVIOUS
+                {t.projects?.navigation?.previous}
               </p>
               <p className="font-display text-xl md:text-2xl text-foreground">
                 {prev.title}
@@ -39,7 +43,7 @@ export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
           >
             <div className="text-right">
               <p className="text-[10px] tracking-[0.3em] text-muted-foreground mb-2">
-                NEXT
+                {t.projects?.navigation?.next}
               </p>
               <p className="font-display text-xl md:text-2xl text-foreground">
                 {next.title}
@@ -54,10 +58,10 @@ export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
           >
             <div className="text-right">
               <p className="text-[10px] tracking-[0.3em] text-muted-foreground mb-2">
-                BACK TO
+                {t.projects?.navigation?.backTo}
               </p>
               <p className="font-display text-xl md:text-2xl text-foreground">
-                ALL PROJECTS
+                {t.projects?.navigation?.allProjects}
               </p>
             </div>
             <ArrowRight className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:translate-x-2 transition-all" />

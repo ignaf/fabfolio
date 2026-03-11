@@ -1,13 +1,10 @@
+"use client"
+
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { ContactHero } from "@/components/contact/contact-hero"
 import { ContactForm } from "@/components/contact/contact-form"
 import { ContactInfo } from "@/components/contact/contact-info"
-
-export const metadata = {
-  title: "Contact / ragecore",
-  description: "Get in touch for styling projects, commissioned pieces, or collaboration inquiries.",
-}
 
 export default function ContactPage() {
   return (

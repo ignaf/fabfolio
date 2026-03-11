@@ -4,29 +4,33 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
-
-const navLinks = [
-  { href: "/", label: "PROJECTS" },
-  { href: "/about", label: "ABOUT" },
-  { href: "/contact", label: "CONTACT" },
-]
+import { LanguageSelector } from "./language-selector"
+import { useTranslations } from "@/components/language-context"
 
 export function Navigation() {
   const pathname = usePathname()
   const [isOpen, setIsOpen] = useState(false)
+  const t = useTranslations()
+
+  const navLinks = [
+    { href: "/", label: t.navigation?.projects || "PROJECTS" },
+    { href: "/about", label: t.navigation?.about || "ABOUT" },
+    { href: "/contact", label: t.navigation?.contact || "CONTACT" },
+  ]
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 mix-blend-difference">
       <nav className="flex items-center justify-between px-6 py-6 md:px-12 lg:px-16">
+        {/* Logo */}
         <Link 
           href="/" 
-          className="font-display text-xl md:text-2xl tracking-wider text-white hover:opacity-70 transition-opacity"
+          className="font-display text-xl md:text-2xl tracking-wider text-white hover:opacity-70 transition-opacity flex-shrink-0"
         >
-          ragecore
+          {t.navigation?.logo || "ragecore"}
         </Link>
 
-        {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-8 lg:gap-12">
+        {/* Desktop Navigation and Language Selector */}
+        <div className="hidden md:flex items-center gap-8 lg:gap-12 ml-auto">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -38,13 +42,14 @@ export function Navigation() {
               {link.label}
             </Link>
           ))}
+          <LanguageSelector />
         </div>
 
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden text-white p-2"
-          aria-label="Toggle menu"
+          className="md:hidden text-white p-2 ml-auto"
+          aria-label={t.navigation?.toggleMenu || "Toggle menu"}
         >
           {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -66,6 +71,9 @@ export function Navigation() {
                 {link.label}
               </Link>
             ))}
+            <div className="border-t border-white/20 w-full pt-8">
+              <LanguageSelector />
+            </div>
           </div>
         </div>
       )}
