@@ -176,7 +176,7 @@
     "archiveLabel": "ARCHIVO",
     "projectsLabel": "PROYECTOS",
     "gallery": {
-      "final": "LOOK FINAL",
+      "finalLook": "LOOK FINAL",
       "process": "PROCESO",
       "sketch": "BOCETO",
       "material": "MATERIAL",
@@ -197,7 +197,59 @@
       "materialsLabel": "MATERIALES",
       "yearLabel": "AÑO",
       "processLabel": "PROCESO"
-    }
+    },
+    "items": [
+      {
+        "id": "obsidian-collection",
+        "title": "OBSIDIANA",
+        "category": "COLECCIÓN",
+        "year": "2024",
+        "description": "Piezas de cuero escultóricas inspiradas en formaciones de vidrio volcánico",
+        "longDescription": "Una colección que explora la belleza bruta y violenta de la obsidiana volcánica. Cada pieza se construye a mano utilizando técnicas que imitan los patrones naturales de fractura del vidrio volcánico — ángulos agudos, superficies reflectantes y negros profundos que parecen absorber la luz. La colección desafía la construcción convencional de prendas, creando esculturas wearable que transforman la silueta humana en algo geológico y antiguo.",
+        "roles": ["Desarrollo de Concepto", "Diseño de Prendas", "Elaboración de Patrones", "Construcción", "Dirección de Estilismo"],
+        "materials": ["Cuero tratado", "Superficies lacadas", "Herrajes metálicos", "Entretelas estructuradas"]
+      },
+      {
+        "id": "rust-editorial",
+        "title": "HERRUMBRE",
+        "category": "EDITORIAL",
+        "year": "2024",
+        "description": "Texturas metálicas oxidadas y estéticas industriales deterioradas",
+        "longDescription": "Una serie editorial que examina la belleza en la descomposición y deterioro. Trabajando con metales oxidados, textiles envejecidos y materiales deliberadamente desgastados, HERRUMBRE crea prendas que parecen estar emergiendo de — o regresando a — la tierra. La colección explora temas de entropía, transformación y el paso del tiempo a través de la moda.",
+        "roles": ["Desarrollo de Concepto", "Tratamiento de Textiles", "Diseño de Prendas", "Estilismo", "Dirección Artística"],
+        "materials": ["Tela de cobre oxidado", "Algodón tratado", "Seda teñida con óxido", "Herrajes envejecidos"]
+      },
+      {
+        "id": "fragment-series",
+        "title": "FRAGMENTO",
+        "category": "SERIE",
+        "year": "2023",
+        "description": "Prendas deconstruidas que exploran la ausencia y presencia",
+        "longDescription": "FRAGMENTO es una exploración continua del espacio negativo en la moda. Al remover deliberadamente, cortar y exponer el funcionamiento interno de las prendas, esta serie cuestiona qué es esencial en la ropa y qué es meramente ornamento. Bordes sin terminar, costuras expuestas y paneles faltantes crean un diálogo entre el cuerpo y la prenda.",
+        "roles": ["Desarrollo de Concepto", "Deconstrucción", "Reconstrucción", "Estilismo"],
+        "materials": ["Prendas vintage", "Algodón crudo", "Lona expuesta", "Bordes sin terminar"]
+      },
+      {
+        "id": "void-capsule",
+        "title": "VACÍO",
+        "category": "CÁPSULA",
+        "year": "2023",
+        "description": "Formas minimalistas en negro explorando la ausencia de color",
+        "longDescription": "VACÍO reduce la moda a sus elementos más esenciales — forma, silueta y movimiento. Trabajando exclusivamente en negros y casi negros, esta colección cápsula utiliza la ausencia de color para aumentar la conciencia de textura, caída y construcción. Cada pieza está diseñada para desaparecer y revelar simultáneamente.",
+        "roles": ["Diseño", "Construcción", "Estilismo"],
+        "materials": ["Lana mate", "Charmeuse de seda", "Twill de algodón"]
+      },
+      {
+        "id": "mesh-installation",
+        "title": "MALLA",
+        "category": "INSTALACIÓN",
+        "year": "2023",
+        "description": "Prendas arquitectónicas de metal tejido y textiles",
+        "longDescription": "MALLA difumina la línea entre moda y arquitectura. Estructuras tejidas a gran escala crean prendas que existen tanto como intervenciones espaciales como piezas wearable. Combinando técnicas de malla de acero con manipulación textil contemporánea, cada pieza transforma al usuario en una instalación móvil.",
+        "roles": ["Concepto", "Trabajo con Metal", "Tejido", "Diseño de Instalación"],
+        "materials": ["Malla de aluminio", "Alambre de acero", "Tela técnica"]
+      }
+    ]
   },
   "footer": {
     "brandName": "ragecore",

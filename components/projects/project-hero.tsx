@@ -13,6 +13,13 @@ export function ProjectHero({ project }: ProjectHeroProps) {
   const t = useTranslations()
   const [scrollY, setScrollY] = useState(0)
 
+  // Get translated project data
+  const translatedProject = t.projects?.items?.find((p: any) => p.id === project.id)
+  const title = translatedProject?.title || project.title
+  const category = translatedProject?.category || project.category
+  const description = translatedProject?.description || project.description
+  const year = translatedProject?.year || project.year
+
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY)
     window.addEventListener("scroll", handleScroll, { passive: true })
@@ -51,17 +58,17 @@ export function ProjectHero({ project }: ProjectHeroProps) {
         <div className="max-w-4xl">
           {/* Category tag */}
           <p className="text-[10px] tracking-[0.4em] text-primary mb-6">
-            {project.category} / {project.year}
+            {category} / {year}
           </p>
 
           {/* Title */}
           <h1 className="font-display text-6xl md:text-8xl lg:text-9xl text-foreground mb-8">
-            {project.title}
+            {title}
           </h1>
 
           {/* Description */}
           <p className="text-lg md:text-xl text-foreground/80 max-w-2xl leading-relaxed">
-            {project.description}
+            {description}
           </p>
         </div>
       </div>

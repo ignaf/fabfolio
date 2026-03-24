@@ -8,6 +8,12 @@ interface ProjectContentProps {
 export function ProjectContent({ project }: ProjectContentProps) {
   const t = useTranslations()
 
+  // Get translated project data
+  const translatedProject = t.projects?.items?.find((p: any) => p.id === project.id)
+  const longDescription = translatedProject?.longDescription || project.longDescription
+  const roles = translatedProject?.roles || project.roles
+  const materials = translatedProject?.materials || project.materials
+
   return (
     <section className="py-24 md:py-32 px-6 md:px-12 lg:px-16">
       <div className="max-w-6xl mx-auto">
@@ -19,7 +25,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
             </p>
             <div className="prose prose-invert prose-lg max-w-none">
               <p className="text-foreground/90 leading-relaxed text-lg">
-                {project.longDescription}
+                {longDescription}
               </p>
             </div>
           </div>
@@ -32,7 +38,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
                 {t.projects?.details?.roleLabel}
               </p>
               <ul className="space-y-2">
-                {project.roles.map((role) => (
+                {roles.map((role:any) => (
                   <li key={role} className="text-sm text-foreground/80">
                     {role}
                   </li>
@@ -46,7 +52,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
                 {t.projects?.details?.materialsLabel}
               </p>
               <ul className="space-y-2">
-                {project.materials.map((material) => (
+                {materials.map((material:any) => (
                   <li key={material} className="text-sm text-foreground/80">
                     {material}
                   </li>

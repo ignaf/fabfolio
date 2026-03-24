@@ -3,6 +3,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import { ArrowUpRight } from "lucide-react"
+import { useTranslations } from "@/components/language-context"
 import type { Project } from "@/lib/projects"
 
 interface ProjectsGridProps {
@@ -10,6 +11,7 @@ interface ProjectsGridProps {
 }
 
 export function ProjectsGrid({ projects }: ProjectsGridProps) {
+  const t = useTranslations()
   return (
     <section className="px-6 md:px-12 lg:px-16 pb-24 md:pb-32">
       <div className="max-w-7xl mx-auto">
@@ -36,6 +38,13 @@ export function ProjectsGrid({ projects }: ProjectsGridProps) {
             ]
             const aspect = aspectRatios[index % aspectRatios.length]
 
+            // Get translated project data
+            const translatedProject = t.projects?.items?.find((p: any) => p.id === project.id)
+            const title = translatedProject?.title || project.title
+            const category = translatedProject?.category || project.category
+            const year = translatedProject?.year || project.year
+            const description = translatedProject?.description || project.description
+
             return (
               <Link
                 key={project.id}
@@ -46,7 +55,7 @@ export function ProjectsGrid({ projects }: ProjectsGridProps) {
                 <div className={`relative overflow-hidden bg-card ${aspect}`}>
                   <Image
                     src={project.heroImage}
-                    alt={project.title}
+                    alt={title}
                     fill
                     className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                   />
@@ -74,13 +83,13 @@ export function ProjectsGrid({ projects }: ProjectsGridProps) {
                     <div className="flex items-end justify-between">
                       <div>
                         <p className="text-[10px] tracking-[0.3em] text-foreground/50 mb-2">
-                          {project.category} / {project.year}
+                          {category} / {year}
                         </p>
                         <h3 className="font-display text-2xl md:text-3xl lg:text-4xl text-foreground">
-                          {project.title}
+                          {title}
                         </h3>
                         <p className="text-sm text-foreground/60 mt-2 max-w-md opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform translate-y-2 group-hover:translate-y-0">
-                          {project.description}
+                          {description}
                         </p>
                       </div>
                       

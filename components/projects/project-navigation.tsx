@@ -12,6 +12,10 @@ interface ProjectNavigationProps {
 
 export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
   const t = useTranslations()
+
+  // Get translated project titles
+  const prevTitle = prev ? (t.projects?.items?.find((p: any) => p.id === prev.id)?.title || prev.title) : null
+  const nextTitle = next ? (t.projects?.items?.find((p: any) => p.id === next.id)?.title || next.title) : null
   return (
     <section className="border-t border-border">
       <div className="grid md:grid-cols-2">
@@ -27,7 +31,7 @@ export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
                 {t.projects?.navigation?.previous}
               </p>
               <p className="font-display text-xl md:text-2xl text-foreground">
-                {prev.title}
+                {prevTitle}
               </p>
             </div>
           </Link>
@@ -46,7 +50,7 @@ export function ProjectNavigation({ prev, next }: ProjectNavigationProps) {
                 {t.projects?.navigation?.next}
               </p>
               <p className="font-display text-xl md:text-2xl text-foreground">
-                {next.title}
+                {nextTitle}
               </p>
             </div>
             <ArrowRight className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:translate-x-2 transition-all" />
